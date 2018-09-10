@@ -61,7 +61,7 @@
 
 ## Information Collected by various sources
 
-##Electrical components used  
+## Electrical components used  
 
 DC motor
 
@@ -71,7 +71,7 @@ GUI MATLAB
 
 Relay & Power supply 
 
-##Mechanical Components used
+## Mechanical Components used
 
 Roller/Sprayer
 
@@ -81,11 +81,15 @@ Linkage
 
 Nuts and Bolts
 
-##Links Used
+## Links Used
 
 https://youtu.be/Rz8SENb2o0s
+
+
 https://youtu.be/fhXouaUAiZ8
+
 https://youtu.be/c20oqCnrmU4 
+
 https://youtu.be/y-EonzTXAGE
 
 ## Direct  solutions for wall panting machines
@@ -107,7 +111,10 @@ If you've got a small  lawn, a battery-powered mower is much easier on you and y
 
 ## Cycle Phone Charger
 
-       This is something that I am very keen to try and make. Apparently, in 9 simple steps you should be able to make a fully functioning cell phone charger that uses the energy generated from your bicycle. You do not need many components to make it work, and actually you do not even need much time. If you are a serious cyclist and in your world there is no destination that cannot be reached on two wheels, then this is definitely something to consider.  
+   This is something that I am very keen to try and make. Apparently, in 9 simple steps you should be able to make a fully 
+   functioning cell phone charger that uses the energy generated from your bicycle. You do not need many components to 
+   make it work, and actually you do not even need much time. If you are a serious cyclist and in your world there is no 
+   destination that cannot be reached on two wheels, then this is definitely something to consider.  
 
 ![](https://cdn.greenoptimistic.com/wp-content/uploads/2015/01/F6MSXSKI48CXX93.MEDIUM.jpg?x81535)
 
