@@ -1,3 +1,8 @@
+ 1.	 **Designers**: Manu , Harish , Nagaraj  ,Satish
+ 2.	 **Clients:** TEAM 5
+ 3.	 **Users:** Asian paints co ltd
+ 4.	 **Need statement:** Wall painting artist 
+
 |SL No|Questions such as| Question category|
 |:---|:-----------------|:-----------------------------------|
 |1.|What type of paint is to used in the machine(water /oil based)|Objective|
