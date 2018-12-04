@@ -16,3 +16,5 @@
 
 ![ff](https://user-images.githubusercontent.com/42534150/49446349-0609f280-f7fa-11e8-81fa-d36c13ed9216.PNG)
 ## Component Hiererchy :
+
+![com](https://user-images.githubusercontent.com/42534150/49446883-25ede600-f7fb-11e8-99de-449304886653.PNG)
