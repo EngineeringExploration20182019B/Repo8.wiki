@@ -12,8 +12,9 @@ Design a wall painting machine that is moveable and can provide option to select
    |                                 |•	Indication for process competition|
 |Refilling of Paint|•	Indication that paint is running out.|
 |                     |•	Indication that the paint is refilled.|
-
-
+## Task 2.4 :  List the inputs, outputs of the system and represent black box model
+| Inputs| | 
+|:---|:-----------------|
 
 
 
