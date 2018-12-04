@@ -28,5 +28,7 @@ Design a wall painting machine that is moveable and can provide option to select
 ## Task 2.6 :Complete the morphological chart by exploring the other alternative means of achieving the subfunctions (You are allowed to use internet to explore means)
 
 ![table](https://user-images.githubusercontent.com/42534150/49443878-942eaa80-f7f3-11e8-9106-a7e22350c179.PNG)
+## Task 2.7 :  In the above table draw the selection path showing  the concepts Draw the 4 conceptual models below
+     ###   Concept 1
 
-                                         
+                                  
