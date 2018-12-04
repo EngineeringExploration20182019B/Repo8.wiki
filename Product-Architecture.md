@@ -10,3 +10,6 @@
 |- Score|  |-22	    |-17|-16|
 |Total|    |+5	|-4	|-5|
 ## Creation of functional structure :
+
+![gg](https://user-images.githubusercontent.com/42534150/49446213-a3185b80-f7f9-11e8-80bc-c7f3807a2009.PNG)
+## Clustruning associated functions and sub functions into module chunks :
