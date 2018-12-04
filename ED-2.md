@@ -13,13 +13,15 @@ Design a wall painting machine that is moveable and can provide option to select
 |Refilling of Paint|•	Indication that paint is running out.|
 |                     |•	Indication that the paint is refilled.|
 ## Task 2.4 :  List the inputs, outputs of the system and represent black box model
+
+
 | Inputs| Outputs| 
 |:---|:-----------------|
 | 1.  Data|1.  Process complication indication|
 |2.  Power source|2.  Mechanical Energy|
 |3.  Material|3.  Painted wall|
 
-
+![bb](https://user-images.githubusercontent.com/42516480/49431474-9a149380-f7d3-11e8-9aea-97629cb64a22.PNG)
 
 
 
