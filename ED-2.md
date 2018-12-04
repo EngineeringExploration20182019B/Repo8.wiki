@@ -24,6 +24,7 @@ Design a wall painting machine that is moveable and can provide option to select
 ![bb](https://user-images.githubusercontent.com/42516480/49431474-9a149380-f7d3-11e8-9aea-97629cb64a22.PNG)
 
 ## Task 2.5:Write the glass box representation of the above system
-
+![snip](https://user-images.githubusercontent.com/42534150/49443526-b70c8f00-f7f2-11e8-8ec5-8913ccb9cd67.PNG)
+## Task 2.6 :Complete the morphological chart by exploring the other alternative means of achieving the subfunctions (You are allowed to use internet to explore means)
 
                                          
