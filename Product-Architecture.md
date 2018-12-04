@@ -13,3 +13,5 @@
 
 ![gg](https://user-images.githubusercontent.com/42534150/49446213-a3185b80-f7f9-11e8-80bc-c7f3807a2009.PNG)
 ## Clustruning associated functions and sub functions into module chunks :
+
+![ff](https://user-images.githubusercontent.com/42534150/49446349-0609f280-f7fa-11e8-81fa-d36c13ed9216.PNG)
