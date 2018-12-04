@@ -2,3 +2,22 @@
 Design a wall painting machine that is moveable and can provide option to select colour for painting to the user. Corresponding of the machine shouldn’t exceed Rs.3000/-. It should spray paint and should cover the entire wall while painting and should coat a minimum of two layers. It should indicate the user after completion of painting work and provide different modes for designing the wall. It should indicate the amount of paint stored in the machine and indicate when its running out paint .
 ## Task 2.2 :   Write use case diagram to represent the above system.
 ## Task 2.3 :  Function Structure (Write detailed system sub functions for each Usecase)
+| Usecases| Subfunctions list| 
+|:---|:-----------------|
+|   Selection of operation  |  •	Allow the user to select the operation.   |
+|                             |•	Display the selected operation. |               
+|Selection of design and colour  |•	Display the available design and colours.|
+ |                                   |•	Display the selected design and colours.|
+  |                                  |•	Start of designing or painting based on user selection.|
+   |                                 |•	Indication for process competition|
+|Refilling of Paint|•	Indication that paint is running out.|
+|                     |•	Indication that the paint is refilled.|
+
+
+
+
+
+
+
+
+                                         
