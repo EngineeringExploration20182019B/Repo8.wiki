@@ -38,26 +38,18 @@
 ## Cost Analysis  
 
 
-  |  Components       |	Description	             |Cost       |
-
-1) DC Motor          |Flat cylinder DC motor         |  Rs.390   |
-
-2) Aurduino          |Generic aurduino robotic kit.  |	Rs.740   |
-
-3) Roller	     |Wool blend roller.	     |  Rs.230   |
-
-4) Connecting wires. |Multi stand wires .            |	Rs.300   |
-
-5) Other equipments  |	Battery ,Base stand ,Arms etc|	Rs.1500  |
+|Sl.no  |  Components       |	Description	             |Cost       |
+|:----------------|:------------|:--------------------|:-----------|
+|1)| DC Motor          |Flat cylinder DC motor         |  Rs.390   |
+|2)| Aurduino          |Generic aurduino robotic kit.  |	Rs.740   |
+|3)| Roller	     |Wool blend roller.	     |  Rs.230   |
+|4)| Connecting wires. |Multi stand wires .            |	Rs.300   |
+|5)| Other equipments  |	Battery ,Base stand ,Arms etc|	Rs.1500  |
 
 
-## PROTOTYPE
-    ![](https://www.expo21xx.com/cipmedia/14937/5.jpg)
 
 ## Interactions :
-      Arduino is connected to system through USB Port, which receives input from MATLAB GUI. Output from Arduino is fed to 
-      the Dual Driver IC, which consequently controls motor 1 and 2 at required intervals. Arduino even controls pump via 
-      relay, which in result actuate the motors and pump when command is provided through GUI.
+   Arduino is connected to system through USB Port, which receives input from MATLAB GUI. Output from Arduino is fed to    the Dual Driver IC, which consequently controls motor 1 and 2 at required intervals. Arduino even controls pump via   relay, which in result actuate the motors and pump when command is provided through GUI.
 
 ## Information Collected by various sources
 
