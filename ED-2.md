@@ -23,7 +23,7 @@ Design a wall painting machine that is moveable and can provide option to select
 
 ![bb](https://user-images.githubusercontent.com/42516480/49431474-9a149380-f7d3-11e8-9aea-97629cb64a22.PNG)
 
-
+## Task 2.5:Write the glass box representation of the above system
 
 
                                          
