@@ -29,6 +29,6 @@ Design a wall painting machine that is moveable and can provide option to select
 
 ![table](https://user-images.githubusercontent.com/42534150/49443878-942eaa80-f7f3-11e8-9106-a7e22350c179.PNG)
 ## Task 2.7 :  In the above table draw the selection path showing  the concepts Draw the 4 conceptual models below
-     ###   Concept 1
-
-                                  
+###   Concept 1
+![img-20181204-wa0001](https://user-images.githubusercontent.com/42534150/49458264-80df0780-f812-11e8-820d-254254219ce8.jpg)
+###   Concept 2                             
