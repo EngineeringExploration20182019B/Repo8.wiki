@@ -18,3 +18,4 @@
 ## Component Hiererchy :
 
 ![com](https://user-images.githubusercontent.com/42534150/49446883-25ede600-f7fb-11e8-99de-449304886653.PNG)
+## Geometric Layout :
