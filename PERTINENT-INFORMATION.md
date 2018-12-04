@@ -1,8 +1,9 @@
 ## NEED STATEMENT
-    Apartment builder AB is looking for artists for wall painting . But, artists are rare to find and with few artists he 
-    may not be able to meet the deadlines. He is looking for alternatives.
+   Apartment builder AB is looking for artists for wall painting . But, artists are rare to find and with few artists he 
+   may not be able to meet the deadlines. He is looking for alternatives.
 
 ## Gathering pertinent information:
+
     The primary aim of project is to design, develop and implement automatic wall painting machine that helps to achieving 
     low cost painting. Despite the advance in robotics and its wide spreading applications, interior wall painting has 
     shared little research activities. The conceptual design of an autonomous wall painting robot is as follows
