@@ -8,3 +8,5 @@
 ### Belt Mechanism
 ![side](https://user-images.githubusercontent.com/42534150/49494439-af49fa80-f885-11e8-9f97-199e678873b4.PNG)
 ### Pulley 
+![pully](https://user-images.githubusercontent.com/42534150/49494693-7fe7bd80-f886-11e8-876e-821b172dabde.PNG)
+
